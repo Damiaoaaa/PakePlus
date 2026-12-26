@@ -1,0 +1,94 @@
+/* 品牌区：红色荷花标识 + 荷韵生花中文品牌名 + HE YUN SHENG HUA 英文标识 */
+.brand {
+  display: flex; align-items: center; gap: 12px;
+  padding: 6px 8px 20px;
+  border-bottom: 1px solid var(--line);
+}
+.brand-mark {
+  width: 76px; height: 48px; flex: none;
+  object-fit: contain; object-position: center;
+}
+.brand-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.brand-name {
+  font-family: var(--kai); font-size: 25px; letter-spacing: 3px;
+  color: var(--seal); font-weight: 400; white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.brand-name .seal-mark {
+  width: 26px; height: 26px; font-size: 11px; border-width: 1.5px;
+  transform: rotate(-6deg); position: relative;
+}
+.brand-en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 10px; letter-spacing: 2.6px; color: var(--orange-dark);
+  margin-top: 3px; white-space: nowrap;
+}
+.brand-sub { font-size: 11px; color: var(--ink-muted); letter-spacing: .5px; margin-top: 4px; }
+
+/* 品牌展示横幅：使用高清-LOGO 与 4000-120 横幅素材 */
+.brand-hero {
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr);
+  gap: 22px; align-items: stretch;
+  background: var(--paper-2); border: 1px solid var(--line-soft);
+  border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow);
+}
+.brand-hero-main { padding: 28px 30px; display: flex; flex-direction: column; justify-content: center; }
+.brand-hero-badge {
+  display: inline-flex; align-items: center; gap: 6px; align-self: flex-start;
+  padding: 3px 11px; border-radius: var(--radius-pill); font-size: var(--fs-xs); letter-spacing: 1px;
+  background: var(--seal-soft); color: var(--seal); font-weight: 600;
+}
+.brand-hero-badge .ink-decor { width: 16px; height: 16px; position: static; }
+.brand-hero h1 { font-family: var(--kai); font-size: var(--fs-hero); font-weight: 400; letter-spacing: 2px; margin: 12px 0 2px; display: inline-flex; align-items: center; gap: 10px; }
+.brand-hero h1 .seal-mark { width: 30px; height: 30px; font-size: 11px; line-height: 1.1; position: relative; }
+.brand-hero .en-line {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px; letter-spacing: 4px; color: var(--orange-dark);
+}
+.brand-hero p { color: var(--ink-soft); margin: 14px 0 20px; max-width: 520px; font-size: 14px; }
+.brand-logo-lockup {
+  display: flex; align-items: center; gap: 14px;
+  padding: 12px 16px; border-radius: 12px; background: #fff;
+  border: 1px solid var(--line-soft); align-self: flex-start;
+}
+.brand-logo-lockup img.brand-lockup-mark { width: 64px; height: 42px; object-fit: contain; }
+.brand-logo-lockup .cn-name { font-family: var(--kai); font-size: 24px; letter-spacing: 2px; color: var(--seal); line-height: 1.15; }
+.brand-logo-lockup .en-name { font-family: Georgia, serif; font-size: 10px; letter-spacing: 2.4px; color: var(--orange-dark); }
+.brand-hero-side { position: relative; overflow: hidden; min-height: 280px; background: var(--paper-3); }
+.brand-hero-side img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.brand-hero-side .side-caption {
+  position: absolute; left: 14px; bottom: 14px; padding: 6px 12px;
+  background: rgba(20, 43, 43, .72); color: #f7f2e7; border-radius: 8px;
+  font-family: var(--kai); font-size: 13px; letter-spacing: 1px;
+}
+
+.banner-strip {
+  position: relative; border-radius: 14px; overflow: hidden;
+  border: 1px solid var(--line-soft); box-shadow: var(--shadow);
+}
+.banner-strip img { width: 100%; height: 150px; object-fit: cover; object-position: center; }
+.banner-strip .banner-overlay {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 28px; gap: 16px;
+  background: linear-gradient(90deg, rgba(20, 43, 43, .72), rgba(20, 43, 43, .18) 60%, rgba(20, 43, 43, .55));
+  color: #fbf8f0;
+}
+.banner-strip .banner-overlay strong { font-family: var(--kai); font-size: var(--fs-lg); font-weight: 400; letter-spacing: 2px; }
+.banner-strip .banner-overlay span { font-size: var(--fs-sm); opacity: .9; }
+.banner-strip .banner-overlay .btn { background: rgba(251, 248, 240, .92); color: var(--ink-deep); }
+.banner-strip .ink-decor.butterfly { right: 130px; top: 10px; width: 52px; height: 46px; opacity: .8; }
+
+/* 品牌素材规范卡 */
+.asset-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.asset-card { padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.asset-thumb {
+  width: 100%; height: 150px; border-radius: 9px; overflow: hidden;
+  background: #fff; border: 1px solid var(--line-soft);
+  display: grid; place-items: center;
+}
+.asset-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.asset-thumb.contain { background: var(--paper-3); }
+.asset-thumb.contain img { object-fit: contain; padding: 8px; }
+.asset-card h3 { font-family: var(--kai); font-size: 16px; font-weight: 400; }
+.asset-card p { font-size: 12px; color: var(--ink-muted); }
+.asset-card code { font-size: 11px; color: var(--orange-dark); word-break: break-all; background: var(--paper-3); padding: 2px 5px; border-radius: 4px; }
