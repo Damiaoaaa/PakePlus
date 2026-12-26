@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="荷韵生花 · 贵港棕编荷花非遗技艺教学平台，一叶一编，荷风自来。">
+  <title>荷韵生花 · 传统技艺教学平台</title>
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/brand.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <div id="motifSprite" aria-hidden="true"></div>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="主导航">
+      <a class="brand" href="#/home" data-route="home" aria-label="荷韵生花 · 贵港棕编荷花非遗学堂 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/icons/lotus-mark-transparent.png" alt="" width="42" height="42">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">荷韵生花</span>
+          <span class="brand-en">HE YUN SHENG HUA</span>
+          <span class="brand-sub">贵港棕编荷花非遗学堂</span>
+        </span>
+      </a>
+      <div class="side-section">修 · 习 · 导 · 航</div>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-footer">
+        <img class="sidebar-decor" src="assets/images/optimized/vertical-decor-sm.jpg" alt="棕编荷花竖版装饰" width="56" height="84" loading="lazy">
+        <div class="sidebar-footer-text">
+          <strong>一叶一编，荷风自来</strong>
+          <span>广西贵港 · 非遗传承工坊</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开导航">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="topbar-brand">
+          <img class="topbar-logo" src="assets/icons/lotus-mark-sm.png" alt="" width="28" height="28">
+          <span class="topbar-title">荷韵生花</span>
+          <span class="topbar-chip" id="topbarChip">学习首页</span>
+        </div>
+        <div class="crumb" id="crumb"></div>
+        <div class="topbar-right">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="globalSearch" type="search" placeholder="搜索非遗课程、练习与作品..." autocomplete="off" aria-label="课程搜索">
+            <button class="search-btn" id="searchBtn" type="button">搜 索</button>
+          </label>
+          <div class="msg-wrap" id="msgWrap">
+            <button class="icon-btn" id="msgBell" type="button" aria-label="消息提醒" aria-expanded="false" aria-haspopup="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+              <i class="dot" id="msgDot"></i>
+              <span class="msg-badge" id="msgBadge" hidden></span>
+            </button>
+            <div class="msg-dropdown" id="msgDropdown" hidden role="dialog" aria-label="顶部消息列表"></div>
+          </div>
+          <a class="user" href="#/profile" data-route="profile" aria-label="个人中心">
+            <span class="avatar" id="topbarAvatar">荷</span>
+            <span class="user-menu">
+              <span class="user-name" id="topbarName">韦荷清</span>
+              <span class="user-role">高级工坊学员</span>
+            </span>
+            <svg class="user-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+        </div>
+      </header>
+      <main class="page" id="page" tabindex="-1"></main>
+    </div>
+  </div>
+  <div class="scrim" id="scrim"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/bundle.js"></script>
+</body>
+</html>
